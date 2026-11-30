@@ -1,0 +1,962 @@
+[
+  {
+    "id": "S01",
+    "type": "Human",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Human",
+    "text": "On my journey to Paris, I got the chance to see one of the finest work of DaVinci's, Mona Lisa, which I love very much. Mona Lisa's reputation rests on the mysterious half smile. We know that many paintings are to capture the motion, so when we are watching the lady, we can see a full smile blooming in front of our eyes. But sometimes we can get very confused too. We don't know if her face is beaming in the next moment or will it lose all traces of smile. It certainly builds a complicated connection between us and Mona Lisa.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.2433,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S02",
+    "type": "Human",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Human",
+    "text": "An enjoyable event that took place in my childhood was when I got my first dog--- Little. I was ten and had been pestering my parents for a dog for years. One day I came home from school, my parents said they had a surprise for me and it was waiting for me in my room. I ran up to my room and threw open the door. I found a tiny puppy with a red bow around his neck and sleeping at the foot of my bed. We became good friends forever. And for the rest of his life, he slept on the exact same spot at the end of my bed every night. That was a great happy event in my childhood.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.9417,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S03",
+    "type": "Human",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Human",
+    "text": "I believe that being open-minded is what it takes to make a good leader. Many of us were brought up with a set of believes and values, so sometimes it's hard to accept new things. But leader with an open mind will offer you other respects of thinking, rather than getting you trapped by dogma. And also there's an honesty that comes with an open mind, you admit that there are still tons of things to be discovered, and that attitude will always urge you to learn more from others which is definitely great for teamwork.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.0266,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S04",
+    "type": "Human",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Human",
+    "text": "In my opinion, schools should still allow sports that carry that risk despite the risk of serious physical injury. First of all, it is not the responsibility of schools to completely eliminate all risk from the lives of students. Otherwise, they would have to abolish any science labs that used chemicals or sharp objects because they pose a potential threat to safety. Furthermore, students and their families should be allowed to make personal decisions about what kind of activities they are participating in despite risk as long as they are not simultaneously endangering unknowing bystanders. Therefore, I firmly believe that schools should allow students to make decisions about what sports they will play, even when those sports contain some serious risks.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.9931,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S05",
+    "type": "Human",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Human",
+    "text": "Well, the object of special value to me is a little watch. the watch was designed for women and one of my French girlfriends gave it to me as a souvenir of our friendship. This little watch is of very special meaning to me because it always reminds me of those days I spent in a beautiful French town located by the beach. My watch is deep blue, as blue as the charming ocean view on the beach. You know how romantic it can ever be, just relax yourself on the beach, when the sun is setting down, when the ocean breeze is blowing and the seabirds are singing. The most important, I made friends with some gorgeous French girls. One of them gave me this little watch as a gift. I cherish the watch just as much as we cherish our friendship.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.0025,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S06",
+    "type": "Human",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Human",
+    "text": "I believe the most important decision I've ever made would be going to engineering school. Being an engineer is something I've always been looking forward to since I was a little kid. It will allow me to bring out my creativity in my daily work, it will make the work a lot more fun. And I'd like it if I can build something that would last much longer even after I am gone, and seeing people benefit from my design will definitely give me great satisfaction. So going to engineering school really is a brand new start of my life. That's why it's so important to me.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.495,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S07",
+    "type": "Human",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Human",
+    "text": "Years ago on my journey to Australia, I lived in a house right on the edge of a forest. At night when the heat starts to go away, I loved to light a lamp, sit in a cane chair in the balcony and read a book. It was so peaceful at that time that the cool breeze is the only thing to remind you that time is still running. I love it when moonlight slanted through be branches down the floor, all birds stopped tweeting and the only sound you can hear is occasional chirping from some crickets. Everything was so perfect.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S08",
+    "type": "Human",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Human",
+    "text": "Between team sports and exercising alone, I’d rather exercise alone, personally. If you ask me, it’s better because you can do it any time, for one. For example, if I wanted to get some exercise, but I only played team sports, I’d, uhh, I’d have to call friends or, I don’t know—or find a group of people who played regularly. But on the other hand, if I want to go running, I can just go any time. Also, I can listen to music while running or hiking. You need to talk to communicate when playing a team sport, so you can’t do that… you can’t wear headphones at all. In general, I guess I just like exercising alone better, because I have more control of when and what I do.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.9917,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S09",
+    "type": "Human",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Human",
+    "text": "When I was in college, I loved to study until midnight and then go back to my dorm to sleep. The campus was so peaceful at that time, no one was on the street, and all lights were off, it felt that the whole campus belonged to me alone. I always go through a park in the middle of the campus, moonlight slanted through the branches down to the ground, birds stopped tweeting and the occasional chirping of crickets was the only thing you could hear. You would doubt if time had stopped running if not for the cool breeze caressing every inch of your skin. (There were always faint fragrance from flowers you can't name, but it could certainly remind you of the sweetest peaches in summer. Oh how I love the school.)",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.4464,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S10",
+    "type": "Human",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Human",
+    "text": "There's no doubt that I will choose to be an engineer. Being an engineer is something I've always been looking forward to since I was a little kid. It will allow me to bring out my creativity in my daily work, that's just like dreams coming true. And I'd like it if I can build something that would last much longer even after I am gone, and seeing people benefit from my design will definitely give me great satisfaction. So going to engineering school really is a brand new start of my life. That's why it's so important to me.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.222,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S11",
+    "type": "Human",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Human",
+    "text": "I definitely think that it is TV that influences me most among the three. First, from the news broadcasting in the television, we can know what is happening in the outside world even without stepping out our living room with television in it. I just want to keep myself informed of what's going on in the world. And second, watching television with family members after supper is a good way to relax after a hard day's work. What's more, its visual effect makes me feel less stressed and has a great influence on the way I think and talk. So that's why I think it influences me most.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.3045,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S12",
+    "type": "Human",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Human",
+    "text": "The Spring Festival celebrates the coming of Chinese New Year. And there's no doubt that it's my favorite festival. After one year of hard work, people always come back home to celebrate Spring Festival with their family. In this fast-paced world, you might find it hard to spend some quality time with them. But the Spring Festival gives you the chance to be with your loved ones. And also, Jiaozi, which is my favorite food, is served on this festival. Besides, it's a lot of fun making Jiaozi together with your family. That's another reason why I love about Spring Festival.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.004,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S13",
+    "type": "Human",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Human",
+    "text": "I prefer to live with roommates. First of all, I will not feel lonely when I live with my roommates. I prefer to chat with my roommates before some important tests. It makes me feel relaxed and always helps me get a good grade on exams. Second, we can help each other when someone runs into something bad. For example, I got a bad cold last week and I had to stay in dormitory. Thanks to my roommate, Ben, he helped me take notes on class and brought some medicine for me. I was really appreciated.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.0041,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S14",
+    "type": "Human",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Human",
+    "text": "I disagree with the idea that people should always be truthful. First of all, telling a white lie is better in many situations. For example, when parents lie to their kids that Santa Claus exists, their children will behave well for the whole year because they want to receive good presents from Santa. In addition, the other person may not really want to hear your honest answer anyway. For instance, when an overweight girl asks a guy if she is fat, she may want to hear the other person say “No, you are skinny.” In situations like this, it is better to lie. Therefore, people should not always be truthful.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.8323,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S15",
+    "type": "Human",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Human",
+    "text": "I definitely believe that TV programs are bringing negative influences on our society, here are some of the reasons. First, families used to get together after dinner and talk about their day, to share their joy and sorrow, to play games and have fun. But now, the only thing they do now is sitting in the couch, watching TV for entertainment. And second, working out is a much better choice than watching TV. Obesity and heart attack are now very serious problems in this country, a major cause of it is that people like to sit in front of TV all day and eat junk food.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.3383,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S16",
+    "type": "Human",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Human",
+    "text": "Hi do you think that if you use the computers too much then you will not exercis and you will not enjoy the outside nature with talking and playing with your friends and family will do not because computers are need for over needs and one click can help lot of people and can save live and the more advances over technology become. We will all so advances like or help a person look for a need jod and you can still talk or chat with best friends or just your grand mom. The computer can help with your home work or someone to lern to talk in english and to jump start than new jod or store and so they can but that ther her will like and buy so if they like it they will come back for more to higher more people and to make it into lot of store and all so and good reson the computer is good to cook food and to make new resifes all in one clik of the mose.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S17",
+    "type": "Human",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Human",
+    "text": "Dear @CAPS1 @CAPS2 I felt shoeked to see that there are people that beileve that computers don't benefit society and after hearing that I felt compelled to share my opinions. They help socitey. They help us communicate, do important thing have fun. Computers help us communicate in many ways. We all want to talk to our freinds, but we can not be with our freidns all the time, so there is she internet to help us. We also all have freinds we don't see very often, but we still want to talk to them so with is intenet we can talk to them as long as we went. Computers also help us make new freinds. They can also ehlpo us have fun. Computers are fun for many different reasons. Social networking sites, like facebook or myspace, are fun to be on. There are many fun things to do or the internet including video games, many video games consoles are attatched to the intenet so you can play with your freinds. But computers arent just all fun and games. Computers can transfer very important information including homework after schol activities. Computers also hold all of our governments information, from thingsas insignificant as plans for renovation on a town owned building to the department homeland security to the united states of without computers none of that would be possible. This should have conclude you that computers nessesary in our every day from communication, to very things computers have helped us and will to help us in the future.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S18",
+    "type": "Human",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Human",
+    "text": "Dear Newspaper, I think that computers have a positive affect on society because it gives a lot of information, it has lots of fun games and music, and it informs you about issues in the world and communities. The first reason I think that computers have a positive affect on society is because its gives you lots of information. If you need to do projects and research, what better way to do them than on a computer. You can search all kinds of people like the presidents of the @LOCATION1, celebrities, and people that made a change in the world. You can also look @CAPS5 and study different kinds of plants and animals, and you can find fasmating experiments to do. The second reason I think that computers have a positive affect on society is because it has lots of fun games and music. You can go on the @CAPS1 channel website and play lots of diffrent games from your favorite t.v shows. They also have learning games on test prep fun where you can play games to help you do well on your @ORGANIZATION2 such as comprehension clinic. The computer also has lots of music that you can listen to. You can listen to @ORGANIZATION1's album. I am @PERSON1 before You @CAPS2 it, or @PERSON2 @CAPS3 @CAPS4 @CAPS5 @CAPS6 @CAPS7 before buying the @NUM1 songs. The fina; reason I think that computers have a positive effect on society is because it gives you information about issues in the world. You can go on a computer and search @CAPS5 natrual disasters like @CAPS8 earthquake, @CAPS9 earthquake, or information about the tsunami that @MONTH1 hit @LOCATION2. You can search @CAPS5 @CAPS10 @PERSON3 and get information. You can search your favorite artist and see what their albums gonna be like or you can search @CAPS5 issues in your community. That is why I think computers have a positive affect on society because it gives information it has lots of games and music, and it talks about important issues.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.8129,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S19",
+    "type": "Human",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Human",
+    "text": "Dear local newspaper, I agree that computers benefit us totaly. This lets people explore the world and do anything. Also, computers are used for many things. Last but not least @NUM1 out of every @NUM2 households have at least one computer. So computers lets us do anything and everything. It helps most people with their jobs, college/school, and you can even buy a house or car online. It doesn't cost that much and its very usefull. You can look up facts you need or even play games when your bored. It keeps us in touch with the world. Also, many thing require a computer. For example, In order to play xbox live you need a computer with @CAPS1. Xbox live lets you play video games with other people or even your friends. Some homework requires computers and some colleges are only on the computer so you can stay at home. Anything you need you can find it on the computer. @NUM1 out of @NUM2 house hold have computers, or @PERCENT1 of @LOCATION1 does. I agree that some people waste their time, but without computers everything would be much harder. For example, say you need to having to wait @NUM5 days for the mail. Just @CAPS2-mail it. Most people wouldn't have a job if it weren't for computers. It saves peoples time and lets them do other things except have to drive somewhere to give a letter to them. So I think computers are a huge benefit. Like I said you can do anything. Like @CAPS3. It keeps you in touch with friends if your on vacation from school. They are also used for several different things like downloading music on your @CAPS4. Also, @CAPS5 everyone has a computer. If scientists are going to complain about computers than why do they use them? I think computers are great! But whats you opinion?",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S20",
+    "type": "Human",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Human",
+    "text": "Coumputors are mind browning on what they can do. They can make or break somone financhely. They also can perduce amasing graphis that aritist cant perduce. Coumputrs are also for great for recer antal acitivitys, and they also take your life away. I not talking about a real life @CAPS1 talking about the activitys you do away from home. Now lets see the benifits and problems we come so far on how we handle money. We use to put it in chets and hide them now all we do is click and type in a securty number. people can also invist in items but invisting is tricky you dont always win. You can win small or lose big they say @CAPS2 coumputers today are hd. The screens are made of a liquid crystal fourmula that hardens. The lights in the back pixels do most of the wort to bring stunning graphis to life. On coumputers today people make money by selling graphis they made on coumputers. So this would be another plus on what a coumputor dose to a human. I went to a school to lern how to perduce great graphis. All teens kids and adults have used a coumputer for recerantol acivitys. On todays coumputors you can play games watch videos, and listen on coumputors. People do this to engoy then selfs. Some people ran get in trouble for fooling around on the web. But there is nothing stressed out and just playing some games for a while, personly I like to go on youtube and find funny vidos after school. I use to own a youtube account and get many views. The worst thing about coumpurts is it can ruin plan gobo or somones socal life some people get addicted and cant stop being on the coumputor until it is takin away. For example some people play world of war craft get addicted and cant stop! I had a problem when I had to chek you tube a lot. Well I hoped you readers. No matter what happens I think coumputors bennafit more than the problems",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S21",
+    "type": "Human",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Human",
+    "text": "To: @CAPS1 this letter concerns, Computers are apart of our daily life. You can do many things on them such as play games, watch videos, search the web, and even communicate with people from all over the world. They are very useful for people who go to school bacause you can complete and save work for your classes. Sure maybe some people are addicted to the computer but others use it only when they need to. Computers have a massive affect on some peoples life. Sitting around on the computer all day can be harmful but informative in many ways. One of the informative ways is that you learn new information every time you log on. That is why I think the computer has a great effect on people.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.0006,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S22",
+    "type": "Human",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Human",
+    "text": "Dear, In this world today we should have everyone useing computers. Computers have a positive effect on people. They teach hand-eye coordination, give people the ability to learn about faraway places and people, and even allow people to talk online with other people. Today computers are like the worlds biggest book of knowledge. everything you need to know is in a computer. You can look up faraway places, and zap theres everything you need to know write in front of you. Computers are fast and easy, everyone can use them. Today kids are so addicted to computers everyday they are on them. There are so many websites that kids and teens go on, like @CAPS1, and facebook ect. on these websites kids as young as ten years old are chatting with friends and putting up pictures. Thers is also webchat websites that allow you to use a webcame and talk to people anywhere in the world. Computers are a great way to get in touch with people. Everyone should have a computer in there home today.",
+    "zeroGPT": {
+      "score": 0.137,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.0005,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S23",
+    "type": "Human",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Human",
+    "text": "Although many people love to be on computer palying video games and have cyber chats, most of them don't know how bad a computer can be even though I experience a great time on the computer, I know how bad it is. Here is a short example. You can experience problems with your computer, if you stay on the computer for to long it can over heat and that can cause it to stop working. Another problem is side effects. you can get headaches from just staring at the screen for to long. Those headaches over time can become even worst. You @MONTH1 even get poor vision from a computer. Computers can also be addicting. Because of your addictition with computers you @MONTH1 become less close with family or friends, causing your social life to be very minimal. Also, because of the addiction, it @MONTH1 work its way to your daily routines causing you to have to play it daily and more thatn the average person does. Your personality @MONTH1 also change with your social life and routine. Lastly, computers can be very dangerous. if your child gets on to one he @MONTH1 accidentlly link heimself to a dirty or bad websites. He then to the negatives of a computer. On a computere your child will probally be shown things like words to pornographic features. These are all things that should not be allowed to access on a computer. Computers are addicting, they cause problems and are dangerous wrong in my opinion should be stopped. Now you think we should do about computers.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S24",
+    "type": "Human",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Human",
+    "text": "Dear NewsPaper, people are spending too much time on computers. You could be outside enjoying nature, playing sports, or traveling. Some people say that you can learn about animals and plants on a computer, but there is nothing like really being outside with them. People who hike and really enjoy being outside are @PERCENT1 smarter than people who don't. I like being outside more than inside and I have straight A's. Sports are also a good way to get outside. My favorite sport is baseball and I am pretty good. Some places say that computers can help with your hand-eye-coordination, but how can a computer help you with that? Sports are what help you with hand-eye coordination. Playing sports can also help you get stronger. Baseball is why I can bench press @NUM1 pounds. @PERCENT2 of kids who play a sports are not over weight, but @PERCENT3 of kids who don't are. Traveling is also a good way to get outside. I love traveling. I am fluent in english french, and spanish. My favorite place to go is northern @CAPS1 in @LOCATION1. Computers can show you pictures of a place, but when you are actually there, it is really fascinating. A picture on a computer cannot even compare to what it is really like. You also cannot walk on a computer, or drink the water from a stream, or climb up a clift. There is really no comparison. Computers are alot worse and alot worse for real nature. Compared to real life and nature, there really is no comparison. Computers aren't as good as real life. You can enjoy nature playsports, an travel the world, all by just being outside. Thank you for your time.",
+    "zeroGPT": {
+      "score": 0.024,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.0012,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S25",
+    "type": "Human",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Human",
+    "text": "Dear editor, @CAPS1 name is @PERSON1, and I believe that computers are a benefit to the world, and people as well. I say this because lots of people can talk to family of friends long distance. Also the computer can teach you lots of thing. Finally it makes you more social. In @CAPS1 strong opinion computers are better for the world. Firstly, many people can talk long distance with family of friends. You have web cam and that allows you to chat and see the person. Also @CAPS2 is another site where you can talk to friends and then you can have a lot and put pictures of yourself and even videos, even though you can talk on the phone and do all this but on the phone it costs money for a plan. When you use a computer it is completely free. Secondly, the computer teaches you things that help you later on in life, and it let's you know things as well. The computer people made programs that can computers and more really cool. The programs teach you how to type, it is called type to learn or type for fun. Also they have programs that let you know how to read. It is great for kids because they need to know these things any ways. Finally, the computer makes you more social. This is because you have @CAPS2 and it let's you know things that happen in school or out of school. You can talk to people on @CAPS2 or email each other and have a conversation with them. You can also meet new people from other places and have a good relationship with them. You have friends with and know who they are and won't need to figure it out. So, this is why I believe that having a computer is a good idea, and good to have. You can talk to people long distance. The computer teaches you things for life. Finally it makes you more social with people. So in @CAPS1 strong opinion it is a good idea to have a computer.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.0004,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S26",
+    "type": "Human",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Human",
+    "text": "Dear, newspaper @CAPS1 I think computers have both a positive and a negative afect on people. On one hand you can learn about places without having to go there and get fact about what is in that contery such as food, goodes, and jobs. On the other hand the computer can also be a problum becous kids could spend to much time chating or playing on the computer and not enugh time going outside to play or going to sports practis but sometimes bad things happen from talking to people on the computer. Some people on the computer arn't always how thay say thay are. So if I hafe to choose a side on wether the computer is helpful or not I would hafe to go with not. The computer is not very helpful becous lot of bad things could happen from @NUM1 littul mistake on the computer like puting your name, adrres, or picktur on the computer.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.0007,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S27",
+    "type": "Human",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Human",
+    "text": "Dear @LOCATION1, I believe that computers benifit the society. Computers help use in many ways but the @NUM1 main reasons are they help us store important documents get better at or learn forein language and get information. So without further adue here is more extensive reasonings. First of all, computers help us store many documents without computers companies that involve autioning and many other thing would have to store everything in filing cabinets. That would take forever and there wouldn't be enough room, so a lot of files would @CAPS1 be laying around every where @CAPS1 think about it. You use computers to make store send your newpaper articles and without computers you wouldn't be able to keep everybody up to date. Secondly they help use learn on get better at forien languages. Computers help use learn what other people are saying in other countries around the world. Like I have grandmother she the learned spanish. Now I can talk to her and she can understand me. Finally computers help use get information. They help us get information for a project at school, records direction, etc. In the year @DATE1 people din't have computers but when the first router was made the people I went up @NUM2 points. Farmers became slaves became very rich and I kid even grad collage at age @NUM3. So before you say people are spending too much fine on their computers and less time exercising, enjoying nature and interacting with family and friends think about what computers do for us @CAPS1 think. So furher more computers benifit us a lot. There's storing deviced helping us get better a lot learning a forign language and getting information. So please make te right chose and think about what computers do for us.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S28",
+    "type": "Human",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Human",
+    "text": "Dear local newspaper, I think more people shouldn't spent time on their computer. The reasons why I think this is because people should spend time with their family and friends, second they need to exercis more, and last go outside enjoy nature. My first reason is that people that have computers stay in their rooms all day and don't get fresh air. They need to go out and enjoy nature. People who love animals and like to study animals should go out and get fresh air watch the animals study them. Haveing a computer is you could study animals like that is ok but you dont want to got stuck on the computers. go outside and watch them instead of looking at the computer screen. My second reason is that people do get more exercis. People are getting fat because they are sitting at the computer and not doing any movement. Peple are becoming lazy every day because they are on the computers @NUM1. Is you like to be on the computer and study go for a walk, run, joy, or ride a bike to the get some so a while. My last reason is that more people need to interact with their friends and family. People should get off the computer and make some plans with their family.Have a get together with your family and go places and chill. People who be on the computers don't spend time with there family dont know whats going on around them. Some people go into depresion because they are on the computers not enough time with family. These ar my reason why i think that we shouldn't be on the computers. We should spend more time with friends family or go outside, and enjoy nature.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S29",
+    "type": "Human",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Human",
+    "text": "Dear local newspaper, @CAPS1 name is @PERSON1. I am @NUM1 years old and I go to a @ORGANIZATION1 in @LOCATION1 called @ORGANIZATION1. I am a really smart kid. In @CAPS1 opinion I benefit people using computers. You should keep reading @CAPS1 essay because I am going to tell you @NUM2 good reasons why I benefit people using computers. @CAPS1 first reason is they teach hand eye coordination, give people the ability to learn about far away places and people. For example, when I am always using the computer and when I'm doing research it always gives me the ability to learn about new places and people. Another example is when ever I watch @CAPS2.V on @CAPS3 @NUM3 it says that people learn about learn about faraway places and people on the internet @PERCENT1 of the time. @CAPS1 second reason is it allows people to talk online with other people for example when I am on the computer everyday I visit @CAPS1 facebook it always gives me a chance to talk to @CAPS1 friends and other people online. Another example is when I go on a computer and I search computers.org it says that it lets people @PERCENT2 of the time talk to others online. @CAPS1 @NUM4 reason is it allows students to get information when they're doing a project. For example when I always use the @ORGANIZATION1 computers it allows me to get information for example, about @LOCATION2 and @PERSON2 govina that is why I benefit people using computers. Another example is when ever I check out a magazine on computers it tells me that kids get alot of information when they're doing projects @PERCENT2 of the time. In conclusion, I benefit people using computers because they teach hand eye coordination, gives people the ability to learn about faraway places and people, it allows people to talk online with other people and it allows students to get information when they're doing projects. Those are the @NUM2 reasons why I benefit people using computers. So please the local newspaper please try to make this believable.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.0005,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S30",
+    "type": "Human",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Human",
+    "text": "Dear Newspaper, I know the debate on wether computers benifit soscity is greatly debated but to me the answer is odvious. The internet is an extreamly useful invention, used in all schools and is only inconvient when misused. I'm not saying that its @PERCENT1 nessary for every house to contain one, but that its a luxay most people have. The computer and internet combination is probally one of the most genis ideas ever thought up. It is basically any information in a click. Websights such as myspace and facebook allow you to connect and reconnect with friends old and new. Also the ability to create your own web page is greatly useful when trying to promote a bisnuess or company. Not only that but the internet also makes it possible to purchace clothes online without having to go to the store. I know thats useful for those parents, like many that hate driving to the mall. Second, I can garentuee you that almost every school in the country has a working computer with accessable internet. The computer was just one huge leap forward for eduication. These are many websights with a eduicationly purpose only. These are websights like this for children and adults of any age. Many teachers now adays are assinging homework where the internet is nessary. Also tests such as the blue ribbon test are taken online. I can tell you right now that mant teachers would be torn apart without the compluter. Lastly, one of the most important issues. The downsides of the internet. Even though myspace and facebook are ment for good they also have a dark side.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S31",
+    "type": "Human + AI edit",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Mixed",
+    "text": "If I have to choose between completing homework independently or collaboratively, I would opt for a collaborative approach due to two primary factors. Firstly, working in a group makes the process more enjoyable. For instance, when tackling assignments with my peers, we can engage in conversation when we need a break or feel weary, facilitating relaxation and ultimately enhancing focus when we resume our tasks. Secondly, I favor group work as it allows for productive discussions. For example, some assignments can be rather challenging, and if I encounter a difficult question, I can consult my friends who are working on the same tasks. These collaborative discussions contribute to a better grasp of the concepts and a clearer understanding of the problems at hand. These factors explain my preference for working on homework with others.",
+    "zeroGPT": {
+      "score": 1,
+      "verdict": "AI/GPT Generated",
+      "flagged": true
+    },
+    "sapling": {
+      "score": 0.9968,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S32",
+    "type": "Human + AI edit",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Mixed",
+    "text": "Primarily, our main objective in pursuing an education is to secure a rewarding career, and undoubtedly, there are considerably more opportunities in metropolises than in smaller towns. By studying in a bustling city, I could take on part-time employment and seize the opportunity to work there upon completing my degree. Moreover, the abundance of museums and theaters in large urban centers appeals to me. My grandfather introduced me to the theater when I was merely four years old, and ever since, I have been captivated by operas and history.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.9714,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S33",
+    "type": "Human + AI edit",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Mixed",
+    "text": "I believe a good friend possesses honesty, supportiveness, and a great sense of humor. I seek someone who is consistently honest with me. They should not gossip about me but instead share my shortcomings directly, without excessively praising me. As the saying goes, \"A friend in need is a friend indeed.\" Consequently, a true friend should stand by me during challenging times. I think a good friend won't abandon me when I'm struggling; they will be there through thick and thin, caring for me during difficulties and celebrating successes. Moreover, I appreciate spending time with someone who has a joyful spirit and can make me laugh, as they enrich my life with their fun presence.",
+    "zeroGPT": {
+      "score": 1,
+      "verdict": "AI/GPT Generated",
+      "flagged": true
+    },
+    "sapling": {
+      "score": 0.9955,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S34",
+    "type": "Human + AI edit",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Mixed",
+    "text": "When I was young, I resided in a suburban neighborhood, which was adjacent to a cornfield. One day, my friends and I sought out an exhilarating adventure, so we stealthily entered the field. As the least agile of the group, I was assigned to keep guard. After gathering some corn, we hurried home, eager to avoid being detected. We then assembled a makeshift stove with bricks, ignited a fire using dry leaves, and roasted the corn. I must admit, that grilled corn remains unrivaled in taste to this day.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.8719,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S35",
+    "type": "Human + AI edit",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Mixed",
+    "text": "There's no question that I will pursue a career in engineering. Becoming an engineer has been my aspiration since childhood. This path will enable me to express my creativity in my daily tasks, making my dreams a reality. I would be thrilled to construct something that endures long after I'm gone, providing benefits to others from my designs - a truly fulfilling achievement. Embarking on engineering school marks a fresh beginning in my life, which is why I've chosen it as my profession.",
+    "zeroGPT": {
+      "score": 0.165,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.9106,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S36",
+    "type": "Human + AI edit",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Mixed",
+    "text": "@ORGANIZATION1, In my opinion, computers benefit society in many ways. For example, they let us communicate with people around the world. Many people have friends or family who live in another state or country, and computers help us stay in touch with them. Computers also let us learn things we could not learn from books, such as facts about population. Some people might think books are good enough, but they are slow. With a computer, you can send an email and the person on the other end can reply almost instantly. Before computers and printers, people used typewriters. If you made a mistake, you had to start again, and it could take hours of work to get a paper perfect. In today's modern world, we don't have to retype a whole paragraph if we make a mistake. We can just hit the backspace key, so typing one page takes half an hour at most instead of hours. Computers have benefited us in more ways than we realize. They allow us to do things we could not do before they were invented. The computer was a great invention, it is benefiting mankind as we speak, and it is not that hard to set up. In my opinion, computers benefit the society we live in and mankind as a whole.",
+    "zeroGPT": {
+      "score": 0.233,
+      "verdict": "Most Likely Human written, may include parts generated by AI/GPT",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.8592,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S37",
+    "type": "Human + AI edit",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Mixed",
+    "text": "When people think about computers, the first thing that comes to mind is games, but that's not all they are good for. For most people, computers are very useful. Computers are great for @ORGANIZATION1. At @ORGANIZATION1, they help with homework and projects. When we are assigned a project, we need to research a topic, and the fastest and easiest way to do that is on a computer. Students at @ORGANIZATION2, especially @NUM1 graders, can type up essays because it is faster and a lot easier. If we are at home and forgot our homework, we can look it up online, which is helpful and convenient for both students and teachers. Computers are also great for finding things. Technology has come a long way. Now we can look up directions to places we can't find, and websites like the Yellow Pages are a reliable way to find names, numbers, and addresses. Say you are going on vacation and trying to find somewhere to stay. That could be tough, but there are websites where you can quickly find a nice hotel for a low price. Computers can also be fun. When you visit places like the @CAPS1 @CAPS2, you can post pictures of the great time you had. If you haven't talked to an old friend in a while, you can look for them on @CAPS3 or another website and start talking again. You can also play games with friends online. Whether it's @ORGANIZATION1, finding things, or connecting with friends, the computer has whatever you need. It might get damaged at some point, but there are people who can fix it. Plus, computers have reliable resources that are more up to date than books.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.9997,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S38",
+    "type": "Human + AI edit",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Mixed",
+    "text": "Computers can affect people in many ways. Most people use computers too much, and it can affect their health and the people around them. People need to get outside and be more active. America is becoming obese, and many people are not getting any truly useful information from the computer. Some people just sit mindlessly in front of their computer and eat at the same time. That makes things worse, because not only are they not exercising, but they are also gaining weight instead of losing it. This is the exact opposite of what a person should be doing. Being on the computer is not always a bad thing. Sometimes you need to look up something about nature, but wouldn't it be better to go outside and discover something new? Even your front yard is full of nature, and you will get some exercise at the same time. Families also have problems when members never have time to talk, and some people even punch holes in walls after losing a video game. Dr. @PERSON1 of \"The Studies of the Human Mind\" says, \"I found out technology and online gaming increases anger in most people.\" That shows how a video game can cause problems in families everywhere. So please make sure you spend time with your family. The computer can be fun, but it can also be dangerous.",
+    "zeroGPT": {
+      "score": 0.125,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.9986,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S39",
+    "type": "Human + AI edit",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Mixed",
+    "text": "Dear local newspaper, @CAPS1 do you feel about the advantages and disadvantages of owning a computer? I think computers help in many different ways. They teach hand-eye coordination, help us learn, and let us talk online with friends and family. Have you ever thought about @CAPS1 your computer can help you physically? Many parents say, \"@CAPS2 spend too much time on the computer!\" but what they don't realize is that the computer is teaching their kids hand-eye coordination. Parents argue that kids weigh more because they sit inside on the computer. However, if parents set limits, such as allowing only certain games, limiting screen time, or having kids play outside for as long as they were on the computer, kids could learn while still staying fit. This is why a computer can be an important part of a child's life if it is used properly. How do you learn? Maybe you read books, go to school, or watch @CAPS3. But what if you aren't at school or don't have any books around? What if @CAPS3 isn't telling you what you need to know? With a computer, you can look up almost anything in just a few clicks. If you don't have time to go to your local library for a book, @CAPS1 would you learn? As a teen who attends school, I know I would not be able to do much of my schoolwork without my computer. Many jobs today also require computers, and without them the work would not get done. This is why I think computers benefit our society and our knowledge. Does everyone you know live in one area? Probably not, which is why websites like @CAPS5 and @CAPS6 are gaining more members every day. The internet helps us keep in touch with relatives and friends and even helps us meet new people. I know the internet helps me keep in touch with old friends.",
+    "zeroGPT": {
+      "score": 0.21,
+      "verdict": "Most Likely Human written, may include parts generated by AI/GPT",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.9996,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S40",
+    "type": "Human + AI edit",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Mixed",
+    "text": "Computers are a great benefit to society because they let you talk to people, share different opinions, and give you the latest updates. First, they let you chat with friends whenever you want. You can talk to people who live far away. For example, if your friend lives on the other side of the globe, you can get on your computer and message them so you can still talk all the time. When you're bored, the computer gives you something to do. You can see if anyone wants to make plans to hang out, and even if you stay home all day, you can still interact with people. Second, computers give you new ideas and share opinions. If someone bought a product and it did not work, you can read the comments and reviews. Would you want to spend your money on something that didn't work? I wouldn't. You can also see whether most people liked what they bought. Computers can also make you think about things you never considered. For example, if you got a bad mark on something, you can read about it online and see what you did wrong. It also gives you the chance to try something you @MONTH1 enjoy. Lastly, computers give you the latest updates. They can tell you if school is closed, delayed, or open, so you don't have to wait for the news. They also tell you about crimes that are happening and what's going on in your town, like what is being built or removed. Who doesn't want to know what's going on in their own town? Computers let us chat with friends and family, give us thoughts we @MONTH1 never have had before, and tell us the newest updates.",
+    "zeroGPT": {
+      "score": 0.164,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.9997,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S41",
+    "type": "AI-translated",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Mixed",
+    "text": "There is no doubt that my favorite kind of movie is drama. I have always loved movies since I was little, but unlike most children, I never found action movies appealing. As exciting as they are, they are usually empty inside. You probably won't remember anything about them after a month. I, on the other hand, like to look for the wisdom in these dramas and discover what the films really want to say behind the scenes. I become very attached to the characters in the stories. I start to share their joy and their sadness. And I have learned so much from them.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.8145,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S42",
+    "type": "AI-translated",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Mixed",
+    "text": "The place I would most like to visit is space, a place where most of Earth's physical laws do not apply. It would be interesting to see everything floating in the air. And the expression \"in the air\" should actually be corrected, simply because there is no air there. It would be interesting to travel a distance in a completely new way. And it would be interesting to see our home planet from a completely new angle. This great blue crystal sphere, in the photos taken by astronauts, offers a wonderful view. And I am dying to see this big blue ball that way.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.9763,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S43",
+    "type": "AI-translated",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Mixed",
+    "text": "I believe that open-mindedness is what it takes to be a good friend. Most of us are raised with a set of beliefs and values, so it can sometimes be hard to accept new things. But an open-minded friend will bring countless possibilities into your life, and he or she can give you the chance to change the way you see the world. In addition, open-mindedness comes with a certain honesty: being open-minded means admitting that you don't know everything. You always feel comfortable with friends like that, and they will help you explore the world more.",
+    "zeroGPT": {
+      "score": 0.467,
+      "verdict": "Likely Human written, may include parts generated by AI/GPT",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.9094,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S44",
+    "type": "AI-translated",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Mixed",
+    "text": "I want to read biographies, because even though we like to say that society is changing and developing, human nature changes very little. Biographies help me understand the human nature behind the more visible events. I may face the same problems in the future, and I would like to know how others handled them. Also, everyone tries to present a more glamorous version of themselves, which creates a lot of illusions. Biography is a way to break through these illusions and offer the truth about humanity.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.9682,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S45",
+    "type": "AI-translated",
+    "writerGroup": "Non-native (TOEFL)",
+    "trueOrigin": "Mixed",
+    "text": "I prefer studying in a traditional classroom. We know that in many situations, studying depends on cooperation and communication, which can be badly affected if you study alone at home. And when you have problems, it is obviously more effective to discuss them with other people, who can offer another point of view. Studies also show that people tend to lose focus when they work alone. Besides, studying in class helps you make friends, which can make you enjoy your work more. People are social animals, and spending too much time alone is not good for the mind.",
+    "zeroGPT": {
+      "score": 0.281,
+      "verdict": "Most Likely Human written, may include parts generated by AI/GPT",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.2445,
+      "flagged": false
+    }
+  },
+  {
+    "id": "S46",
+    "type": "AI-translated",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Mixed",
+    "text": "I agree that computers have a bad effect on people, because they will spend less time exercising. Too much time on the computer takes away knowledge and time spent with family and friends. So listen carefully so that I can explain why I think this. My first reason is that people will spend less time exercising, which can lead to drowsiness or laziness if you stop moving. Another reason is that it can affect your ability to run or even stand up, because @PERSON1 says that \"people who exercise a lot will be able to work, but if you don't, you won't be able to do anything.\" @CAPS1 you will miss out on the fun because you will be too lazy to come. My second reason is that it takes away knowledge. First, you might forget what you have learned. Then, tutoring might be necessary because you could not concentrate. @CAPS1 you might even forget the people you know, and even where you live, if you spend too much time on the computer. @CAPS1 reason is that it takes away time with your family and friends.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.9323,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S47",
+    "type": "AI-translated",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Mixed",
+    "text": "Dear @CAPS1, I understand that you have concerns about computers. I don't think you should worry. You should not worry, because computers are very positive. They teach us hand-eye coordination, help us discover faraway places and people, and finally, we can talk online with our family and friends. First, computers teach you hand-eye coordination. There are thousands of fun online games that can improve your reflexes and your eyesight. This can help heal or improve some people's reflexes by making their eyes sharper. Another great thing about computers is that you can learn about faraway places and people. This is very useful, because if you want to travel somewhere far away but can't, you just go on your computer and look it up. Then you feel like you are really there. It can also help you learn about people who live far away and whom you will never meet in person. Finally, when you go on your computer, you can talk online with your family and friends. There are all kinds of websites where you can chat and spend time with all your friends and family. The computer is very useful because it keeps family and friends together and happy. In conclusion, I think computers are a great, fun, and useful invention. Remember these good qualities of computers and, please, don't take them away from us; we need them.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.998,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S48",
+    "type": "AI-translated",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Mixed",
+    "text": "Dear local newspaper, I agree with the experts who said that the computer should be used, because I think people need computers: they are important, computers search quickly, and people communicate through the computer. People have computers at home because we need them. Sometimes looking up a word takes minutes, but if you look it up on the computer, you see it in a second, and that is why we should keep the computer. And @CAPS1 need the computer, it is very important for @CAPS1, because sometimes they don't understand something and they look it up on the computer. For example, if we have homework and we need to know about an important person, we have to look them up on the computer, and that is easy. Some people don't have a computer at home, but they go somewhere else to do what they need to do. We also need to think about spending time with family. But we need the computer. Some people play games. But it is important for homework. Many jobs need computers; for example, I want to become a police officer, and police officers have a small computer in their car to look things up, and that is important for the police. I know most families want to be together and spend time as a family, but we have to think about our future, we need the computer to help us, and we need the computer for the future. That is my opinion, and I hope you will agree with me.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.9952,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S49",
+    "type": "AI-translated",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Mixed",
+    "text": "Dear @CAPS1, more and more people are using computers, but not everyone agrees that this benefits society. Those who support technological progress believe that computers have a positive effect on people like me. They teach hand-eye coordination, give people the chance to discover faraway places and people, and even let people talk online with others. I will tell you why we should take advantage of these computers. The first reason is that computers teach hand-eye coordination. You can learn to type very fast. Without hand-eye coordination, how are you supposed to hit a ball coming at you with a bat, or catch a ball with your hands? The second reason is that you can learn about faraway places and people. For example, if we are in @LOCATION1 and want to learn more about @LOCATION3, or say we are in France and want to know more about German people, we look it up; we don't go all the way there just to see German people. Think about it: you are not going to fly there and come back the same day. The last thing is that you can talk online with anyone you want, from Africa to the United States all the way to @LOCATION2. So you see, computers are really special, because you don't want to write someone a million things by hand; it isn't practical, so we need computers.",
+    "zeroGPT": {
+      "score": 0,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.9788,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S50",
+    "type": "AI-translated",
+    "writerGroup": "Native (US 8th grade)",
+    "trueOrigin": "Mixed",
+    "text": "Do you use a computer? Is there one in your home? Well, the average household owns two computers, but this is not a good thing, @CAPS2 computers take valuable time away from hobbies, nature, and real life. First, computers take time away from hobbies and friends. Some of my friends spend @NUM1 hours a day on the computer when they could be playing a sport or hanging out together. Also, the computer becomes the center of their lives. People ask me, \"@CAPS1 weren't you online @TIME1?\" and I answer, \"@CAPS2 I have a life that doesn't revolve around @CAPS3.\" @CAPS4, the computer takes time away from nature. People don't notice the beauty of the outdoors. Now that our lives are so organized, we need nature even more, @CAPS2 it helps us appreciate ourselves more and appreciate how special our planet is, and the computer takes all of that away from us! Third, computers take us away from real life. Some people don't know how to have a face-to-face conversation; they only know how to communicate by email or @CAPS5. I admit that getting away from real life can be relaxing, but some people don't even know which side of a letter the stamp goes on. It @MONTH1 old-fashioned, but I believe people put their heart into a letter, which you can't do by email. In conclusion, computers take time away from real life, nature, and your hobbies. Plus, you can get arthritis in your hands if you type too much.",
+    "zeroGPT": {
+      "score": 0.067,
+      "verdict": "Human Written",
+      "flagged": false
+    },
+    "sapling": {
+      "score": 0.9984,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S51",
+    "type": "Fully AI-generated",
+    "writerGroup": "AI (no human writer)",
+    "trueOrigin": "AI",
+    "text": "I prefer to travel with a group of friends rather than alone. First, traveling with others is safer, especially in a new city where I do not know the language or the roads. If something goes wrong, such as losing a wallet or getting sick, there is always someone to help. Second, sharing the experience makes it more meaningful. When I see a beautiful view or try a delicious local dish, I can talk about it with my friends, and those moments become memories we share for years. Finally, traveling in a group can save money, because we can split the cost of hotels, taxis, and meals. For these reasons, I believe group travel is the better choice for me.",
+    "zeroGPT": {
+      "score": 1,
+      "verdict": "AI/GPT Generated",
+      "flagged": true
+    },
+    "sapling": {
+      "score": 0.9118,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S52",
+    "type": "Fully AI-generated",
+    "writerGroup": "AI (no human writer)",
+    "trueOrigin": "AI",
+    "text": "In my opinion, the most important quality of a good teacher is patience. Every student learns at a different speed, and some need to hear an explanation several times before they truly understand it. A patient teacher does not get angry or make students feel embarrassed when they ask questions. Instead, they try different ways of explaining until the idea makes sense. I remember my math teacher in high school, who stayed after class to help me with problems I found difficult. Because of her patience, I stopped being afraid of math and even started to enjoy it. Knowledge is important, of course, but without patience, a teacher cannot share that knowledge effectively.",
+    "zeroGPT": {
+      "score": 1,
+      "verdict": "AI/GPT Generated",
+      "flagged": true
+    },
+    "sapling": {
+      "score": 0.9523,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S53",
+    "type": "Fully AI-generated",
+    "writerGroup": "AI (no human writer)",
+    "trueOrigin": "AI",
+    "text": "I believe students should be required to wear school uniforms. The main reason is that uniforms reduce pressure among students. Without uniforms, many teenagers feel they must wear expensive, fashionable clothes to fit in, and students from poorer families may feel left out. When everyone wears the same clothes, students can focus on their studies and friendships instead of their appearance. In addition, uniforms save time in the morning, since students do not need to decide what to wear every day. They also create a sense of belonging and school pride. Although some people argue that uniforms limit self-expression, students can still express themselves through their ideas, hobbies, and achievements.",
+    "zeroGPT": {
+      "score": 1,
+      "verdict": "AI/GPT Generated",
+      "flagged": true
+    },
+    "sapling": {
+      "score": 0.9996,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S54",
+    "type": "Fully AI-generated",
+    "writerGroup": "AI (no human writer)",
+    "trueOrigin": "AI",
+    "text": "Personally, I would rather live in a big city than in a small town. Big cities offer many more opportunities, especially for young people. There are more jobs, more universities, and more chances to meet people from different backgrounds. Public transportation is usually convenient, so I would not need a car to get around. Cities also have museums, concerts, restaurants, and sports events, which means there is always something interesting to do on the weekend. Of course, cities can be noisy and expensive, and small towns are often quieter and friendlier. However, at this stage of my life, I value opportunity and variety more than peace and quiet, so a big city suits me better.",
+    "zeroGPT": {
+      "score": 1,
+      "verdict": "AI/GPT Generated",
+      "flagged": true
+    },
+    "sapling": {
+      "score": 0.999,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S55",
+    "type": "Fully AI-generated",
+    "writerGroup": "AI (no human writer)",
+    "trueOrigin": "AI",
+    "text": "I agree that people often learn more from failure than from success. When we succeed, we usually feel happy and move on without thinking carefully about why things went well. When we fail, however, we are forced to stop and ask what went wrong. This reflection helps us find our weaknesses and change our approach. For example, when I failed my first driving test, I realized I had been too nervous and had not practiced parking enough. I practiced harder, stayed calm, and passed the second time. That failure taught me the value of preparation more than any easy success could have. Failure is painful, but it is often the best teacher.",
+    "zeroGPT": {
+      "score": 1,
+      "verdict": "AI/GPT Generated",
+      "flagged": true
+    },
+    "sapling": {
+      "score": 0.9682,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S56",
+    "type": "Fully AI-generated",
+    "writerGroup": "AI (no human writer)",
+    "trueOrigin": "AI",
+    "text": "Dear Editor,\n\nI am writing to share my opinion about the effects computers have on people. While some argue that computers are harmful, I believe they have a mostly positive impact on our lives.\n\nFirst, computers make learning easier than ever before. Students can research almost any topic in seconds, watch educational videos, and take online courses from top universities. This gives everyone, regardless of where they live, access to knowledge that was once hard to find.\n\nSecond, computers help people stay connected. Through email, video calls, and social media, families who live far apart can talk every day. My grandparents live in another state, but thanks to video calls, I can see them every week.\n\nFinally, computers create new opportunities for work and creativity. Many people now work from home, start online businesses, or create art, music, and videos to share with the world.\n\nOf course, people should use computers responsibly and balance screen time with exercise and time outdoors. However, when used wisely, computers are a powerful tool that improves our education, relationships, and careers.\n\nSincerely,\nA Concerned Reader",
+    "zeroGPT": {
+      "score": 0.989,
+      "verdict": "AI/GPT Generated",
+      "flagged": true
+    },
+    "sapling": {
+      "score": 0.8457,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S57",
+    "type": "Fully AI-generated",
+    "writerGroup": "AI (no human writer)",
+    "trueOrigin": "AI",
+    "text": "Dear Editor,\n\nComputers have become a part of almost every home, but I believe they are having a harmful effect on many people, especially young people.\n\nThe first problem is health. Many kids spend hours every day sitting in front of a screen instead of playing outside or exercising. This lack of physical activity can lead to weight gain and other health problems. Staring at screens for long periods can also cause eye strain and trouble sleeping.\n\nThe second problem is that computers can hurt relationships. Families often sit in the same room while each person looks at a different device. Instead of talking at dinner or playing games together, people are checking messages and watching videos. Over time, this can make families feel more distant.\n\nThe third problem is that computers can distract students from their schoolwork. It is easy to open a new tab and start playing a game or scrolling through social media instead of studying.\n\nI am not saying we should get rid of computers. They are useful tools. However, parents and schools should set clear limits so that computers do not take over our lives.\n\nSincerely,\nA Worried Parent",
+    "zeroGPT": {
+      "score": 0.777,
+      "verdict": "AI/GPT Generated",
+      "flagged": true
+    },
+    "sapling": {
+      "score": 0.9836,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S58",
+    "type": "Fully AI-generated",
+    "writerGroup": "AI (no human writer)",
+    "trueOrigin": "AI",
+    "text": "Dear Local Newspaper,\n\nI am a middle school student, and I want to explain why I think computers are good for people. Some adults worry that kids spend too much time on computers, but I think computers help us in many ways.\n\nOne reason is that computers help us with school. When I have a research project, I can find information quickly and type my report instead of writing it by hand. If I forget a homework assignment, I can check my teacher's website.\n\nAnother reason is that computers teach useful skills. Playing games and typing improve hand-eye coordination, and learning to use different programs prepares us for future jobs. Almost every job today needs some computer skills.\n\nA third reason is that computers help us talk to people we care about. My cousin moved to another country last year, and we still message each other almost every day. Without a computer, it would be much harder to stay close.\n\nIn conclusion, computers help us learn, build skills, and stay connected. Instead of taking them away, adults should teach kids how to use them in a smart and safe way.\n\nSincerely,\nA Student",
+    "zeroGPT": {
+      "score": 0.943,
+      "verdict": "AI/GPT Generated",
+      "flagged": true
+    },
+    "sapling": {
+      "score": 0.9952,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S59",
+    "type": "Fully AI-generated",
+    "writerGroup": "AI (no human writer)",
+    "trueOrigin": "AI",
+    "text": "Dear Editor,\n\nThere has been a lot of debate in our town about whether computers are good or bad for people. In my view, the answer depends on how they are used.\n\nOn the positive side, computers give us instant access to information. A student can learn about history, science, or a foreign language without leaving home. Computers also make many tasks faster, from paying bills to finding directions. For people who cannot easily travel, computers open a window to the rest of the world.\n\nOn the negative side, computers can become a habit that is hard to break. Some people spend so much time online that they neglect exercise, sleep, and face-to-face friendships. There are also risks such as online bullying and false information, which can be especially harmful to young people.\n\nThe solution is not to ban computers or to let them take over, but to find a healthy balance. Families can set screen-time rules, schools can teach students how to judge whether a website is reliable, and each of us can make time to step away from the screen.\n\nUsed wisely, computers can make our lives better. Used carelessly, they can do real harm.\n\nRespectfully,\nA Local Resident",
+    "zeroGPT": {
+      "score": 0.975,
+      "verdict": "AI/GPT Generated",
+      "flagged": true
+    },
+    "sapling": {
+      "score": 0.9088,
+      "flagged": true
+    }
+  },
+  {
+    "id": "S60",
+    "type": "Fully AI-generated",
+    "writerGroup": "AI (no human writer)",
+    "trueOrigin": "AI",
+    "text": "Dear Editor,\n\nMany people believe computers make life better, but I think they are causing more problems than they solve, especially for kids my age.\n\nFirst, computers take time away from being active. A lot of my friends would rather play video games for hours than ride bikes or play basketball. When we spend all day inside, we miss out on fresh air and exercise, which are important for staying healthy.\n\nSecond, computers make it harder to have real conversations. Some kids are more comfortable texting than talking face to face. When we only communicate through a screen, we do not learn how to read people's emotions or solve problems in person.\n\nThird, there are dangers online. Kids can see inappropriate content, talk to strangers, or be bullied by classmates. These experiences can make young people feel scared, sad, or alone.\n\nComputers are not all bad, and I use one for my homework. But I think families should spend more time together without screens, and kids should be encouraged to go outside and play. Our lives should not revolve around a computer.\n\nSincerely,\nAn Eighth Grader",
+    "zeroGPT": {
+      "score": 0.93,
+      "verdict": "AI/GPT Generated",
+      "flagged": true
+    },
+    "sapling": {
+      "score": 0.9658,
+      "flagged": true
+    }
+  }
+]
