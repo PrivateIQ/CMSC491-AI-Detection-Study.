@@ -1,17 +1,49 @@
-# CMSC 491 — AI-writing detection notice prototype v5
+# CMSC 491 - AI Detection Study
 
-Run `npm install`, then `npm run dev`. Open the displayed local URL.
+## About the project
 
-Upload CSV, XLSX, XLS or the original detectorData.json using facilitator setup. No research data is bundled. The first spreadsheet worksheet must have headers in row one: `id`, `text`, `zeroGPTScore`, `saplingScore`. Optional: `type`, `writerGroup`, `trueOrigin`, `zeroGPTFlagged`, `saplingFlagged`. Common aliases are accepted. Download the example CSV template from the app. Select fraction (0–1, original dataset) or percentage (0–100) for unformatted spreadsheet scores. Explicit percent strings and Excel percent-formatted cells are handled automatically. Original nested JSON scores remain fractions. Missing flag labels are shown as not provided, not inferred. Duplicate IDs or invalid records reject the entire upload. Files are read locally and kept in memory until page reload; no server upload or persistence.
+This project looks at how students react to AI-writing detection results and whether giving students an explanation or a chance to appeal makes the process feel more fair.
 
-Facilitator selects a sample, detector and condition. Existing score-only, explanation and simulated appeal views are preserved. Appeals are not stored or sent. Use supervised sessions: facilitator controls are not access-controlled. Study consent, condition assignment, survey collection and deployment are separate. Use approved de-identified data only. Scores are not proof of AI use.
+The website uses results collected from ZeroGPT and Sapling rather than running its own AI detector.
 
-For an existing checkout, overlay the ZIP files without deleting `.git`; remove the obsolete `src/detectorData.json` if present. If sensitive data was previously committed, removing the file does not remove it from Git history.
+## How to run the website
 
-## Original detector testing workbook
+Make sure Node.js is installed. Open a terminal in the project folder and run:
 
-Upload the original Excel workbook directly. The importer joins the Samples and Results worksheets by ID, ignores README and Summary, preserves recorded flags and uses the original fractional score scale. No spreadsheet edits are necessary.
+```bash
+npm install
+npm run dev
+```
 
-The dataset preview renders every imported sample in a vertically scrollable table with sticky column headings.
+Open the localhost link shown in the terminal.
 
-The Preview score display dropdown switches all preview rows between fractions and percentages immediately without reimporting or changing recorded values. Participant notices continue to use percentages consistently across conditions.
+## How to use the prototype
+
+1. Upload the detector testing Excel file.
+2. Scroll through the dataset to view the writing samples and scores.
+3. Choose whether to display the scores as fractions or percentages in the preview.
+4. Select a writing sample and either ZeroGPT or Sapling.
+5. Open one of the three study conditions.
+
+The original detector testing workbook can be uploaded without making any changes to it. The website also supports CSV, XLS, XLSX and JSON files. A CSV template is available on the website for new datasets.
+
+For a new flat spreadsheet, use the column names `id`, `text`, `zeroGPTScore` and `saplingScore`. Select the correct input score scale before uploading. Missing flag labels are not guessed. The original workbook uses its recorded fractional scores and flags automatically.
+
+## Study conditions
+
+- **Score only:** The student sees the detector score and writing sample.
+- **Score and explanation:** The student also sees an explanation of the score and the limitations of AI detectors.
+- **Score and appeal:** The student gets instructions on how to challenge the result and can submit a simulated appeal.
+
+## Tools used
+
+- React
+- JavaScript
+- HTML and CSS
+- Vite
+
+## Important notes
+
+This is a research prototype, not an actual academic misconduct system. An AI detection score does not prove that someone used AI.
+
+Uploaded datasets stay in the browser until the page is refreshed. Simulated appeals are not saved or sent to an instructor. Use approved, de-identified datasets only. The facilitator should assign conditions and supervise the session because the setup screen is not access-controlled. Consent and survey responses are handled separately.
