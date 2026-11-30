@@ -24,13 +24,18 @@
    response.value = ''; response.disabled = true; submit.disabled = true;
    byId('ack').textContent = 'Simulated response completed. Your text was not saved or sent.';
   });
-  if (!config.formUrl || !/^entry\.\d+$/.test(config.conditionEntry)) {
+  if (!config.formUrl) {
    status.textContent = 'The survey is not available yet. Please contact the study facilitator.'; return;
   }
   const url = new URL(config.formUrl);
   if (url.protocol !== 'https:' || url.hostname !== 'docs.google.com' || !url.pathname.includes('/forms/') || !url.pathname.endsWith('/viewform')) throw Error('Survey link is not configured correctly.');
-  url.searchParams.set('usp','pp_url');
-  url.searchParams.set(config.conditionEntry, String(config.conditionValues?.[condition] ?? condition));
+  const value = String(config.conditionValues?.[condition] ?? condition);
+  if (/^entry\.\d+$/.test(config.conditionEntry || '')) {
+   url.searchParams.set('usp','pp_url');
+   url.searchParams.set(config.conditionEntry, value);
+  } else {
+   byId('condition-instruction').textContent = 'When the survey asks for your condition number, enter ' + value + '. Remember this number before continuing.';
+  }
   byId('survey').disabled = false;
   status.textContent = '';
   byId('survey').addEventListener('click', () => { response.value=''; location.assign(url.href); });
