@@ -1,49 +1,25 @@
-# CMSC 491 - AI Detection Study
+# CMSC 491 — AI detection study (V6)
 
-## About the project
+This project shows how students experience different AI-writing notices using recorded detector results, not a live detector.
 
-This project looks at how students react to AI-writing detection results and whether giving students an explanation or a chance to appeal makes the process feel more fair.
+## Run locally
 
-The website uses results collected from ZeroGPT and Sapling rather than running its own AI detector.
+Use Node.js 22 (or compatible Node 20+) and npm. Run `npm install` and `npm run dev`. Open the URL printed in the terminal. The project uses React 18.3, Vite 5.4 and SheetJS 0.20.3.
 
-## How to run the website
+## Participant study
 
-Make sure Node.js is installed. Open a terminal in the project folder and run:
+The main page automatically loads S04 and its recorded Sapling score of 99.31% (0.9931 in the supplied workbook). Confirm the score with the team before recruitment. Each new tab session gets an approximately equal-probability random condition; refreshing normally keeps the assignment. This does not guarantee exactly ten participants per group or prevent repeat participation. Group 1 sees the score, group 2 adds explanation, and group 3 adds the same explanation and a simulated appeal. No names, emails or appeal text are saved. Only the condition number is passed to the survey. Hosting providers may retain normal access logs; do not promise absolute anonymity.
 
-```bash
-npm install
-npm run dev
-```
+## Connect Mosi's survey
 
-Open the localhost link shown in the terminal.
+Ask for the full prefilled Google Forms link. In `public/survey-config.json`, enter the full `https://docs.google.com/forms/.../viewform` URL as `formUrl` and the condition question's `entry.123456789` key as `conditionEntry`. Set `conditionValues` to the exact accepted answers for groups 1–3. The button stays disabled until configured. Confirm that all three values prefill correctly and that the form does not collect emails, names or require sign-in. Obtain any required consent separately using the approved study protocol. Appeals are simulated only, so collect any approved appeal-related outcome in the survey, not here.
 
-## How to use the prototype
+## Researcher mode
 
-1. Upload the detector testing Excel file.
-2. Scroll through the dataset to view the writing samples and scores.
-3. Choose whether to display the scores as fractions or percentages in the preview.
-4. Select a writing sample and either ZeroGPT or Sapling.
-5. Open one of the three study conditions.
+Open `/researcher.html` on the same site. Upload Excel, CSV or JSON; the original workbook's Samples and Results sheets are joined by ID. Choose a sample and detector, then open a condition for demonstration. Preview all rows and switch score formats. This page is not password protected; do not share its link with participants or upload identifiable data. Uploaded data stays in browser memory.
 
-The original detector testing workbook can be uploaded without making any changes to it. The website also supports CSV, XLS, XLSX and JSON files. A CSV template is available on the website for new datasets.
+## Deploy
 
-For a new flat spreadsheet, use the column names `id`, `text`, `zeroGPTScore` and `saplingScore`. Select the correct input score scale before uploading. Missing flag labels are not guessed. The original workbook uses its recorded fractional scores and flags automatically.
+Run `npm run build` and `npm run preview` to test the production build. In Netlify import the existing GitHub repository, choose `main`, build command `npm run build`, publish directory `dist`. Vercel can use the Vite preset and `dist`. Share only the main page after the survey is connected and tested. Test all three conditions and the survey on a laptop and phone. Do not publish the full source workbook or personal data. The study page bundles only the approved S04 stimulus and score.
 
-## Study conditions
-
-- **Score only:** The student sees the detector score and writing sample.
-- **Score and explanation:** The student also sees an explanation of the score and the limitations of AI detectors.
-- **Score and appeal:** The student gets instructions on how to challenge the result and can submit a simulated appeal.
-
-## Tools used
-
-- React
-- JavaScript
-- HTML and CSS
-- Vite
-
-## Important notes
-
-This is a research prototype, not an actual academic misconduct system. An AI detection score does not prove that someone used AI.
-
-Uploaded datasets stay in the browser until the page is refreshed. Simulated appeals are not saved or sent to an instructor. Use approved, de-identified datasets only. The facilitator should assign conditions and supervise the session because the setup screen is not access-controlled. Consent and survey responses are handled separately.
+When updating the existing Git checkout, copy these files over the old ones while keeping `.git`. Delete any obsolete `src/detectorData.json` from the current tree. Previously committed data remains in Git history.

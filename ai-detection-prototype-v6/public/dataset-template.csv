@@ -1,0 +1,2 @@
+id,text,zeroGPTScore,saplingScore,type,writerGroup,trueOrigin,zeroGPTFlagged,saplingFlagged
+DEMO1,Example writing for testing only.,0.25,0.85,Demo,Demo,Unknown,false,true
